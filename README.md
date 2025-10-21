@@ -1,5 +1,4 @@
 # agri_predict_kenya
-# Project Mavuno AI 🌱
 
 **Using Machine Learning to Forecast Crop Yields and Ensure Food Security in Kenya.**
 
@@ -51,11 +50,13 @@ Our model has demonstrated strong predictive power, achieving the following resu
 #### 1. Actual vs. Predicted Yield
 This scatter plot shows a strong correlation between our model's predictions and the actual harvest data.
 
-*(Your screenshot of the 'actual_vs_predicted.png' plot goes here)*
+![Actual vs. Predicted Plot](Screenshot from 2025-10-22 00-12-58.png)
+
 
 #### 2. Key Predictive Factors
 Rainfall and region were identified as the most significant factors influencing crop yield, highlighting the importance of location-specific climate data.
 
+![Feature Importance Plot](Screenshot from 2025-10-22 00-13-31.png)
 
 ---
 
